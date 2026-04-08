@@ -1,6 +1,7 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import StatsSection from "@/components/StatsSection";
+import NasaLiveFeed from "@/components/NasaLiveFeed";
 import DetectionFeed from "@/components/DetectionFeed";
 import HowItWorks from "@/components/HowItWorks";
 import Footer from "@/components/Footer";
@@ -11,6 +12,7 @@ const Index = () => {
       <Navbar />
       <HeroSection />
       <StatsSection />
+      <NasaLiveFeed />
       <DetectionFeed />
       <HowItWorks />
       <Footer />
