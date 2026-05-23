@@ -11,14 +11,11 @@ const Navbar = () => {
           </span>
         </div>
         <div className="hidden md:flex items-center gap-8 font-display text-sm text-muted-foreground">
-          <a href="#" className="hover:text-foreground transition-colors">Pipeline</a>
-          <a href="#" className="hover:text-foreground transition-colors">Data</a>
-          <a href="#" className="hover:text-foreground transition-colors">API</a>
-          <a href="#" className="hover:text-foreground transition-colors">Publications</a>
+          <a href="#" className="hover:text-foreground transition-colors">Home</a>
+          <a href="https://www.nasa.gov/news/" className="hover:text-foreground transition-colors">Space News</a>
+          <a href="https://eyes.nasa.gov/apps/solar-system/#/home" className="hover:text-foreground transition-colors">View Space</a>
+          <a href="#" className="hover:text-foreground transition-colors">Profile</a>
         </div>
-        <button className="px-4 py-2 rounded-md bg-primary text-primary-foreground font-display text-sm font-semibold hover:bg-primary/90 transition-colors">
-          Access Portal
-        </button>
       </div>
     </nav>
   );
